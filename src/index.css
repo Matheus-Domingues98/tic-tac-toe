@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: #f5f5dc;
+    color: #222;
+}
+
+
+a {
+    color: #4b3e2f;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+button, input, textarea {
+    outline: none;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    background: #e0d6c3;
+}
+::-webkit-scrollbar-thumb {
+    background: #8b7b5a;
+    border-radius: 4px;
+}
